@@ -1,0 +1,16 @@
+Gun Camera / 照相枪 - sources and licences
+
+Terrain and maps
+- (c) OpenStreetMap contributors, data available under the Open Database License (ODbL) 1.0, https://www.openstreetmap.org/copyright
+  The road, field, woodland, water and building outlines in assets/terrain/*/vec.xc are derived from OpenStreetMap and are offered under the ODbL 1.0.
+- Contains modified Copernicus Sentinel data (Sentinel-2)
+- Copernicus DEM GLO-30, (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA; all rights reserved
+- ESA WorldCover 10 m, (c) ESA WorldCover project, CC BY 4.0; contains modified Copernicus Sentinel data processed by the ESA WorldCover consortium
+
+Sound
+- Music written for the game; instrument samples from VSCO 2 Community Edition (Sam Gossner, Simon Dalzell), CC0 1.0
+- Sound effects built from CC0 1.0 recordings: freesound.org nos. 276597, 329616, 329617, 160355, 741173, 741174, 741175, 220062, 209769, 320788, 437726, 437787, 438522, 480002, 210102, 642961, 371839, 170139, 718919, 412145, 412171, 855599, 370345; The Free Firearm Sound Library (Ben Jaszczak and others, opengameart.org)
+
+Aircraft, ships, buildings, people, trees and effects: built for this game.
+
+Code: three.js, MIT, see LICENSE-three.txt. Fonts: SIL OFL 1.1, see OFL-fonts.txt.

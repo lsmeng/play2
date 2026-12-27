@@ -87,7 +87,7 @@ if(!G.own&&F){
   Object.defineProperty(IM,'src',{configurable:true,enumerable:src.enumerable,get:src.get,set:function(v){hook(this);src.set.call(this,v)}});
   var dec=IM.decode;if(dec)IM.decode=function(){var el=this;return dec.call(el).catch(async function(e){await nap(30);var s=el.__try;if(!s)throw e;await wait(s);return dec.call(el)})}}
 }
-})({"id":"skyhook","v":"bf04e66250","own":1})</script><script type="importmap">{"imports":{"./playlog.js":"./playlog.js?ver=8af34516"}}</script><script>(function(){
+})({"id":"skyhook","v":"958063166f","own":1})</script><script type="importmap">{"imports":{"./playlog.js":"./playlog.js?ver=8af34516"}}</script><script>(function(){
 /* 凌霄:离开页面时会存,点「续飞」回来,停在歇脚页;还没起飞过就停在开局那张信笺 */
 var G={id:'skyhook',where:function(){return txt('[data-n]',/驿路与挑战|Routes & challenges/)?null:$('[data-n]')||!$('[data-action=pause]')&&!$('canvas')?undefined:1},
 back:function(){if(txt('*',/^(歇脚|Paused)$/)||txt('[data-n]',/^\s*(起飞|Launch)/))return true;if(txt('[data-n]',/驿路与挑战|Routes & challenges/))return void tap('[data-n="0"]');if(!$('[data-n]')&&!$('#load'))key('Escape')}};
@@ -149,7 +149,7 @@ if(was&&Date.now()-was.t<3e4){
   setTimeout(go,150)})()}}
 
 setInterval(function(){if(!gone&&(!was||!was.back||was.done))at=here()},1000);
-})();</script><!--/again--><link rel="icon" href="data:,"><link rel="stylesheet" href="./g49c94341/style.css"><link rel="modulepreload" href="./g49c94341/main.js">
+})();</script><!--/again--><link rel="icon" href="data:,"><link rel="stylesheet" href="./g6c9afac2/style.css"><link rel="modulepreload" href="./g6c9afac2/main.js">
 <style>.en .slips u{top:auto;bottom:.4em}@media(max-height:500px){.en .scrolls .on b{font-size:15px}.en .slips u{font-size:.6em;right:.4em}}
 #load p{white-space:nowrap}#load small{display:block;margin:.5em 0 0!important;font-size:.8em;opacity:.85;font-variant-numeric:tabular-nums}
 #load.idle i{transform:scaleX(.06)!important;animation:idle 1.4s ease-in-out infinite alternate}#load.work i{animation:idle 1s ease-in-out infinite alternate}
@@ -162,7 +162,8 @@ setInterval(function(){if(!gone&&(!was||!was.back||was.done))at=here()},1000);
 .shell p,.shell button{font-family:"Kaiti SC",STKaiti,KaiTi,"PingFang SC","Microsoft YaHei",sans-serif}
 .lang{position:absolute!important;right:2.2vw;top:2.4vh;margin:0!important;font-size:1em!important}
 #turn{display:none}@media(orientation:portrait) and (pointer:coarse){html:not(.up) #turn{display:flex}}
-</style></head>
+</style><style id="phone-1227">@media(max-height:500px) and (pointer:coarse){main.mail>footer{position:sticky;bottom:-3vh;z-index:3}main.mail>footer button{background:#1b0f0ce8}}</style>
+</head>
 <body><!--share-img--><img src="/play/share/skyhook-s.jpg?v=8e9d0ebc" alt="" aria-hidden="true" width="400" height="400" fetchpriority="low" decoding="async" style="all:initial;position:absolute;left:-9999px;top:0;width:400px;height:400px;pointer-events:none"><!--/share-img--><script>/* 清晰度:默认原生,带不动才降,会自己升回来,不存盘 */(function(){var W=window,touch=matchMedia('(pointer:coarse)').matches,M1=0.8,full=1,old=1,res=0,cap=1,capFor=0,wait=90,avg=16,calm=0,slow=0,rose=0,cool=6,last=0,hitch=false,from=null,hold=0,fns=[],gpu=null;
 function name(){if(gpu===null){gpu='';try{var g=document.createElement('canvas').getContext('webgl2'),x=g.getExtension('WEBGL_debug_renderer_info');gpu=String(g.getParameter(x?x.UNMASKED_RENDERER_WEBGL:g.RENDERER));x=g.getExtension('WEBGL_lose_context');x&&x.loseContext()}catch(e){}}return gpu}
 function m1(){return !touch&&/apple/i.test(name())&&!/M[2-9]|M\d\d|M1 (Pro|Max|Ultra)/.test(name())}
@@ -212,4 +213,4 @@ requestAnimationFrame(function(t){last=t;requestAnimationFrame(tick)})})();</scr
  window.addEventListener('unhandledrejection',function(e){if(!ready)boot.stuck(e.reason)})
  if(!window.DecompressionStream||!window.WebGL2RenderingContext)boot.stuck('缺 WebGL2 或 DecompressionStream')
 })()
-</script><script type="module" src="./g49c94341/main.js" onerror="boot.miss()"></script></body></html>
+</script><script type="module" src="./g6c9afac2/main.js" onerror="boot.miss()"></script></body></html>

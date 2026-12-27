@@ -92,7 +92,7 @@ if(!G.own&&F){
   Object.defineProperty(IM,'src',{configurable:true,enumerable:src.enumerable,get:src.get,set:function(v){hook(this);src.set.call(this,v)}});
   var dec=IM.decode;if(dec)IM.decode=function(){var el=this;return dec.call(el).catch(async function(e){await nap(30);var s=el.__try;if(!s)throw e;await wait(s);return dec.call(el)})}}
 }
-})({"id":"rts","v":"de4a14d909"})</script><script>(function(){
+})({"id":"rts","v":"ff1872f5d5"})</script><script>(function(){
 /* 潮汐战线:断的那一刻先另存一份「画面中断」,重开后读回来、停在暂停页,再把这一份删掉。它自己的提示窗会挡住按钮,收掉 */
 var G={id:'rts',where:function(){var h=window.G.host,m=h.match;return m&&!m.replay&&!m.sim.over?{k:m.sim.cfg.map,m:m.sim.cfg.mission||''}:null},
 save:function(){var d=document.querySelector('.gpu-lost');if(d)d.remove();var h=window.G.host,m=h.match;if(m&&!m.replay&&!m.sim.over&&h.app.m===m)return h.saves.put(zh()?'画面中断':'Graphics interruption')},
@@ -182,8 +182,8 @@ W.crisp={touch:touch,on:function(f){fns.push(f)},ratio:function(o,px,top){var d=
  get strong(){return !touch&&!(navigator.deviceMemory<=4)&&!m1()&&/apple m\d|nvidia|geforce|quadro|rtx|gtx|radeon (rx|pro)|\brx \d|\barc\b/i.test(name())},
  pin:function(v){hold=v?1e9:0;cap=1;from=null;v&&set(v)},get lo(){return lo(0)},get avg(){return avg}};
 requestAnimationFrame(function(t){last=t;requestAnimationFrame(tick)})})();</script>
-<script type="module" crossorigin src="./assets/index-BPGDzhH__d36d6ed7b2.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-v8WAbfJN_d36d6ed7b2.css">
+<script type="module" crossorigin src="./assets/index-BPGDzhH__a16b1b5765.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-v8WAbfJN_a16b1b5765.css">
 </head>
 <body><!--share-img--><img src="/play/share/rts-s.jpg?v=04a8e61d" alt="" aria-hidden="true" width="400" height="400" fetchpriority="low" decoding="async" style="all:initial;position:absolute;left:-9999px;top:0;width:400px;height:400px;pointer-events:none"><!--/share-img--><canvas id="c"></canvas><div id="ui"></div></body>
 </html>

@@ -1,4 +1,4 @@
-import{E as e,F as t,L as n,R as r,pr as i,w as a}from"./index-BPGDzhH__d36d6ed7b2.js";var o=`
+import{E as e,F as t,L as n,R as r,pr as i,w as a}from"./index-BPGDzhH__a16b1b5765.js";var o=`
 .hud.m10 :is(.card,.sel,.res,.heroes,.groups,.quick,.tbar,.alerts){display:none!important}
 .hud .choir{position:absolute;right:calc(20px + var(--sr,0px));bottom:calc(20px + var(--sb,0px));padding:15px;pointer-events:auto;width:272px;transform:scale(var(--k));transform-origin:right bottom;border:1px solid transparent;border-image:var(--p-plate) 124 fill/31px/7px;color:#f4ecd9;font:600 17px/1.4 var(--f-ui);touch-action:none}
 .hud .choir[hidden],.hud.cut .choir{display:none}

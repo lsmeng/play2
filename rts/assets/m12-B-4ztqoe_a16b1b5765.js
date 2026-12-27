@@ -1,4 +1,4 @@
-import{D as e,O as t,pr as n}from"./index-BPGDzhH__d36d6ed7b2.js";var r=`
+import{D as e,O as t,pr as n}from"./index-BPGDzhH__a16b1b5765.js";var r=`
 .hud.m12 .sel,.hud.m12 .card,.hud.m12 .heroes,.hud.m12 .res,.hud.m12 .groups,.hud.m12 .quick,.hud.m12 .alerts,.hud.m12 .tbar{display:none!important}
 .hud .m12deck{position:absolute;bottom:calc(18px + var(--sb,0px));right:calc(18px + var(--sr,0px));width:min(500px,58vw);pointer-events:auto;color:#deedf1;font:600 16px/1.34 var(--f-ui);font-variant-numeric:tabular-nums}
 .hud .m12deck section{display:flex;gap:4px}

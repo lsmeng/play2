@@ -1,4 +1,4 @@
-import{V as e,pr as t}from"./index-BPGDzhH__d36d6ed7b2.js";var n=`
+import{V as e,pr as t}from"./index-BPGDzhH__a16b1b5765.js";var n=`
 .hud.m9 .sel,.hud.m9 .card,.hud.m9 .heroes,.hud.m9 .res,.hud.m9 .groups,.hud.m9 .quick,.hud.m9 .alerts,.hud.m9 .tbar{display:none!important}
 .hud .m9skills{position:absolute;right:calc(18px + var(--sr,0px));bottom:calc(18px + var(--sb,0px));display:grid;justify-items:end;gap:5px;pointer-events:auto;color:#d5faf2;font:600 16px/1.3 var(--f-ui);text-align:right}
 .hud .m9skills button,.hud .m9skills span{font:inherit;color:inherit;background:#101f1df0;padding:8px 13px;border:1px solid #8ab6ab}

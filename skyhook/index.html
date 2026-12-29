@@ -87,7 +87,7 @@ if(!G.own&&F){
   Object.defineProperty(IM,'src',{configurable:true,enumerable:src.enumerable,get:src.get,set:function(v){hook(this);src.set.call(this,v)}});
   var dec=IM.decode;if(dec)IM.decode=function(){var el=this;return dec.call(el).catch(async function(e){await nap(30);var s=el.__try;if(!s)throw e;await wait(s);return dec.call(el)})}}
 }
-})({"id":"skyhook","v":"d599cd2911p188768","own":1})</script><script type="importmap">{"imports":{"./playlog.js":"./playlog.js?ver=8af34516"}}</script><script>(function(){
+})({"id":"skyhook","v":"6c6ffaa905p48f67f","own":1})</script><script type="importmap">{"imports":{"./playlog.js":"./playlog.js?ver=8af34516"}}</script><script>(function(){
 /* 凌霄:离开页面时会存,点「续飞」回来,停在歇脚页;还没起飞过就停在开局那张信笺 */
 var G={id:'skyhook',where:function(){return txt('[data-n]',/驿路与挑战|Routes & challenges/)?null:$('[data-n]')||!$('[data-action=pause]')&&!$('canvas')?undefined:1},
 back:function(){if(txt('*',/^(歇脚|Paused)$/)||txt('[data-n]',/^\s*(起飞|Launch)/))return true;if(txt('[data-n]',/驿路与挑战|Routes & challenges/))return void tap('[data-n="0"]');if(!$('[data-n]')&&!$('#load'))key('Escape')}};
@@ -149,7 +149,7 @@ if(was&&Date.now()-was.t<3e4){
   setTimeout(go,150)})()}}
 
 setInterval(function(){if(!gone&&(!was||!was.back||was.done))at=here()},1000);
-})();</script><!--/again--><link rel="icon" href="data:,"><link rel="stylesheet" href="./gf7af03fb/style.css"><link rel="modulepreload" href="./gf7af03fb/main.js">
+})();</script><!--/again--><link rel="icon" href="data:,"><link rel="stylesheet" href="./gf7af03fb/style.css"><link rel="modulepreload" href="./gf7af03fb/main.js?v=16002900">
 <style>.en .slips u{top:auto;bottom:.4em}@media(max-height:500px){.en .scrolls .on b{font-size:15px}.en .slips u{font-size:.6em;right:.4em}}
 #load p{white-space:nowrap}#load small{display:block;margin:.5em 0 0!important;font-size:.8em;opacity:.85;font-variant-numeric:tabular-nums}
 #load.idle i{transform:scaleX(.06)!important;animation:idle 1.4s ease-in-out infinite alternate}#load.work i{animation:idle 1s ease-in-out infinite alternate}
@@ -368,4 +368,4 @@ if(!W.__pa)/*auto27-*/requestAnimationFrame(function(t){last=t;requestAnimationF
  window.addEventListener('unhandledrejection',function(e){if(!ready)boot.stuck(e.reason)})
  if(!window.DecompressionStream||!window.WebGL2RenderingContext)boot.stuck('缺 WebGL2 或 DecompressionStream')
 })()
-</script><script type="module" src="./gf7af03fb/main.js" onerror="boot.miss()"></script></body></html>
+</script><script type="module" src="./gf7af03fb/main.js?v=16002900" onerror="boot.miss()"></script></body></html>
